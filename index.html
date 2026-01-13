@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2-5반 랜덤 자리배치 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header-box">
+            <h1>2-5반 랜덤 자리배치 프로그램</h1>
+        </header>
+
+        <section class="controls-box">
+            <div class="file-input-wrapper">
+                <input type="file" id="csvFile" accept=".csv">
+                <label for="csvFile" class="custom-file-upload">
+                    📂 CSV 파일 업로드
+                </label>
+                <span id="fileName">선택된 파일 없음</span>
+            </div>
+            <button id="startBtn" class="neo-btn">자리배치 시작!</button>
+            <a href="example.csv" download="example.csv" class="download-link">테스트용 예시 파일 다운로드</a>
+        </section>
+
+        <section class="classroom-box">
+            <div class="chalkboard">칠 판</div>
+            <div id="seatGrid" class="seat-grid">
+                <!-- 자리는 JS로 생성됩니다 -->
+            </div>
+        </section>
+    </div>
+
+    <!-- 툴팁 -->
+    <div id="tooltip" class="tooltip hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
